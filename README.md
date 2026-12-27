@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="sensing-automation logo" width="100%">
+</p>
+
 
 
 # Software Development Artifacts by Stage
