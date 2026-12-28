@@ -88,7 +88,7 @@ sudo systemctl restart apache2
 2. PHP 서버 준비
 
    * php-imap 설치 및 Apache 재시작
-   * `config.php`에 Gmail 아이디와 앱 비밀번호 입력
+   * 환경 변수 `GMAIL_USER`(Gmail 아이디)와 `GMAIL_APP_PASSWORD`(앱 비밀번호)를 웹 서버에 설정 (`config.php`가 `getenv()`로 읽음, 파일에 직접 쓰지 않기)
    * `poll_interval` 값으로 새로고침 주기 지정 (예: 30초)
 3. 브라우저에서 `http://서버주소/index.php` 접속
 
