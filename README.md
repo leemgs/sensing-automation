@@ -4,6 +4,8 @@
 
 # sensing-automation
 
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — stage flow, latest v27 pipeline and repository dashboard charts generated from this repository's own files.
+
 Experiments toward an **AI news "sensing" web app**: a PHP app that reads alert
 mails (e.g. Google Alerts) from a mailbox over IMAP or POP3, sends the mail body
 to an LLM chat-completions API, and saves the LLM's summary as an HTML report
